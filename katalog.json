@@ -34,6 +34,17 @@
       "version": "32.80",
       "size": "34 MB",
       "packageName": "org.smarttube.stable"
+    },
+    {
+      "id": "smarttube-beta",
+      "name": "SmartTube Beta",
+      "category": "Video",
+      "desc": "YouTube TV tanpa iklan, versi beta resmi terbaru.",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/smarttube-beta.png",
+      "apkUrl": "https:\/\/github.com\/yuliskov\/SmartTube\/releases\/download\/32.93\/SmartTube_beta_32.93_universal.apk",
+      "version": "32.93",
+      "size": "34 MB",
+      "packageName": "org.smarttube.beta"
     }
   ]
 }
