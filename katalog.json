@@ -1,0 +1,17 @@
+{
+  "store": "Feloz Store",
+  "version": 1,
+  "apps": [
+    {
+      "id": "feloz-tube",
+      "name": "Feloz Tube",
+      "category": "Video",
+      "desc": "Nonton video YouTube tanpa iklan di Android Box. Tampilan neon, Shorts terbaru, resolusi 360p-1080p HD.",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/feloz-tube.png",
+      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/feloz-tube-6.19.apk",
+      "version": "6.19",
+      "size": "53 MB",
+      "packageName": "com.gg.tubetv"
+    }
+  ]
+}
