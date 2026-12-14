@@ -78,6 +78,17 @@
       "version": "3L",
       "size": "9 MB",
       "packageName": "bayustecu.gvision.lite.v3"
+    },
+    {
+      "id": "play.aktv.jo2",
+      "name": "AK-TV-2",
+      "category": "Siaran TV",
+      "desc": "Indonesian",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/play.aktv.jo2.png?v=1797277260",
+      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/play.aktv.jo2-6.0.jo.apk",
+      "version": "6.0.Jo",
+      "size": "14 MB",
+      "packageName": "play.aktv.jo2"
     }
   ]
 }
