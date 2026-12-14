@@ -111,6 +111,17 @@
       "version": "3.0.320 ChoyoApps",
       "size": "20 MB",
       "packageName": "com.rblive.tv"
+    },
+    {
+      "id": "com.faae.faaetv",
+      "name": "Faae Faaetv",
+      "category": "Siaran TV",
+      "desc": "",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/com.faae.faaetv.png?v=1797278368",
+      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/com.faae.faaetv-1.26.23.apk",
+      "version": "1.26.23",
+      "size": "8 MB",
+      "packageName": "com.faae.faaetv"
     }
   ]
 }
