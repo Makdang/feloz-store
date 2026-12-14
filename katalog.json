@@ -23,6 +23,17 @@
       "version": "2.9",
       "size": "31 MB",
       "packageName": "com.feloz.karaoke"
+    },
+    {
+      "id": "smarttube-stable",
+      "name": "SmartTube Stable",
+      "category": "Video",
+      "desc": "YouTube TV tanpa iklan, versi stabil resmi.",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/smarttube-stable.png",
+      "apkUrl": "https:\/\/github.com\/yuliskov\/SmartTube\/releases\/download\/32.80s\/SmartTube_stable_32.80_universal.apk",
+      "version": "32.80",
+      "size": "34 MB",
+      "packageName": "org.smarttube.stable"
     }
   ]
 }
