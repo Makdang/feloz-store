@@ -89,17 +89,6 @@
       "version": "6.0.Jo",
       "size": "14 MB",
       "packageName": "play.aktv.jo2"
-    },
-    {
-      "id": "com.luthpunk.aurastream",
-      "name": "Aura TV",
-      "category": "Siaran TV",
-      "desc": "Indonesian",
-      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/com.luthpunk.aurastream.png?v=1797277480",
-      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/com.luthpunk.aurastream-1.2.8.apk",
-      "version": "1.2.8",
-      "size": "7 MB",
-      "packageName": "com.luthpunk.aurastream"
     }
   ]
 }
