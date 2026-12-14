@@ -133,6 +133,17 @@
       "version": "15.0",
       "size": "12 MB",
       "packageName": "com.genztv.app"
+    },
+    {
+      "id": "com.sumaleng.tv",
+      "name": "Sumaleng TV",
+      "category": "Siaran TV",
+      "desc": "event",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/com.sumaleng.tv.png?v=1797278567",
+      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/com.sumaleng.tv-1.2.apk",
+      "version": "1.2",
+      "size": "18 MB",
+      "packageName": "com.sumaleng.tv"
     }
   ]
 }
