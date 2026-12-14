@@ -67,6 +67,17 @@
       "version": "4.8.0",
       "size": "69 MB",
       "packageName": "com.lagradost.cloudstream3"
+    },
+    {
+      "id": "bayustecu.gvision.lite.v3",
+      "name": "bayustecu.gvision.lite.v3.App",
+      "category": "Siaran TV",
+      "desc": "Indonesian",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/bayustecu.gvision.lite.v3.png",
+      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/bayustecu.gvision.lite.v3-3l.apk",
+      "version": "3L",
+      "size": "9 MB",
+      "packageName": "bayustecu.gvision.lite.v3"
     }
   ]
 }
