@@ -12,6 +12,17 @@
       "version": "6.19",
       "size": "53 MB",
       "packageName": "com.gg.tubetv"
+    },
+    {
+      "id": "feloz-karaoke",
+      "name": "Feloz Karaoke",
+      "category": "Karaoke",
+      "desc": "Karaoke di rumah serasa di tempat karaoke. Coba gratis 1 jam, aktivasi Rp10.000\/bulan.",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/feloz-karaoke.png",
+      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/feloz-karaoke-2.9.apk",
+      "version": "2.9",
+      "size": "31 MB",
+      "packageName": "com.feloz.karaoke"
     }
   ]
 }
