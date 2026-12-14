@@ -56,6 +56,17 @@
       "version": "1.0.0",
       "size": "21 MB",
       "packageName": "com.fornax.vortex"
+    },
+    {
+      "id": "com.lagradost.cloudstream3",
+      "name": "CloudStream Revolution",
+      "category": "Video",
+      "desc": "aja",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/com.lagradost.cloudstream3.png",
+      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/com.lagradost.cloudstream3-4.8.0.apk",
+      "version": "4.8.0",
+      "size": "69 MB",
+      "packageName": "com.lagradost.cloudstream3"
     }
   ]
 }
