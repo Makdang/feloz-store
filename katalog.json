@@ -91,17 +91,6 @@
       "packageName": "play.aktv.jo2"
     },
     {
-      "id": "aura-tv",
-      "name": "aura tv",
-      "category": "Siaran TV",
-      "desc": "Indonesian",
-      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/aura-tv.png?v=1797277393",
-      "apkUrl": "https:\/\/sfile.co\/hSA5eCXkqsE",
-      "version": "",
-      "size": "",
-      "packageName": ""
-    },
-    {
       "id": "com.luthpunk.aurastream",
       "name": "Aura TV",
       "category": "Siaran TV",
