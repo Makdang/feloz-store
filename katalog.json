@@ -122,6 +122,17 @@
       "version": "1.26.23",
       "size": "8 MB",
       "packageName": "com.faae.faaetv"
+    },
+    {
+      "id": "com.genztv.app",
+      "name": "GENZTV",
+      "category": "Siaran TV",
+      "desc": "indonesia",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/com.genztv.app.png?v=1797278475",
+      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/com.genztv.app-15.0.apk",
+      "version": "15.0",
+      "size": "12 MB",
+      "packageName": "com.genztv.app"
     }
   ]
 }
