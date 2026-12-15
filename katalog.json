@@ -158,17 +158,6 @@
       "packageName": "com.zentaratv.lite"
     },
     {
-      "id": "bone-tv",
-      "name": "BONE TV",
-      "category": "TV & Siaran Langsung",
-      "desc": "Aplikasi TV & siaran langsung untuk Android Box.",
-      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/bone-tv.png",
-      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/bone-tv-3.2.apk",
-      "version": "3.2",
-      "size": "11 MB",
-      "packageName": "com.bonetv.iptv"
-    },
-    {
       "id": "aktv",
       "name": "AK TV",
       "category": "TV & Siaran Langsung",
@@ -431,6 +420,17 @@
       "version": "1.0.0",
       "size": "21 MB",
       "packageName": "com.fornax.vortex"
+    },
+    {
+      "id": "com.bonetv.iptv",
+      "name": "BONE TV",
+      "category": "Siaran TV",
+      "desc": "Indonesian",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/com.bonetv.iptv.png?v=1797322520",
+      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/com.bonetv.iptv-3.2.apk",
+      "version": "3.2",
+      "size": "11 MB",
+      "packageName": "com.bonetv.iptv"
     }
   ]
 }
