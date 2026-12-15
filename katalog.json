@@ -574,6 +574,17 @@
       "version": "2.5",
       "size": "13 MB",
       "packageName": "com.playz.tv"
+    },
+    {
+      "id": "com.riki.tangofatv",
+      "name": "Riki Tangofatv Tangofa App",
+      "category": "Siaran TV",
+      "desc": "Indonesian",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/com.riki.tangofatv.png?v=1797335635",
+      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/com.riki.tangofatv-1.21.apk",
+      "version": "1.21",
+      "size": "37 MB",
+      "packageName": "com.riki.tangofatv"
     }
   ]
 }
