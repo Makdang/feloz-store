@@ -166,6 +166,17 @@
       "version": "3.32.1",
       "size": "77 MB",
       "packageName": "com.rheia.patrino"
+    },
+    {
+      "id": "com.ion.tv",
+      "name": "ion tv",
+      "category": "Siaran TV",
+      "desc": "Indonesian",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/com.ion.tv.png",
+      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/com.ion.tv-1.1.11.apk",
+      "version": "1.1.11",
+      "size": "9 MB",
+      "packageName": "com.ion.tv"
     }
   ]
 }
