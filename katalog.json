@@ -563,6 +563,17 @@
       "version": "4.9.1",
       "size": "73 MB",
       "packageName": "com.lagradost.cloudstream3"
+    },
+    {
+      "id": "com.playz.tv",
+      "name": "Playz Pro Application",
+      "category": "Siaran TV",
+      "desc": "indonesia",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/com.playz.tv.png?v=1797335467",
+      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/com.playz.tv-2.5.apk",
+      "version": "2.5",
+      "size": "13 MB",
+      "packageName": "com.playz.tv"
     }
   ]
 }
