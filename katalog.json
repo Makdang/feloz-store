@@ -431,6 +431,17 @@
       "version": "3.2",
       "size": "11 MB",
       "packageName": "com.bonetv.iptv"
+    },
+    {
+      "id": "com.booking.okrtravel",
+      "name": "CinePlus",
+      "category": "Video",
+      "desc": "Indonesian",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/com.booking.okrtravel.png?v=1797322752",
+      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/com.booking.okrtravel-1.1.1.apk",
+      "version": "1.1.1",
+      "size": "14 MB",
+      "packageName": "com.booking.okrtravel"
     }
   ]
 }
