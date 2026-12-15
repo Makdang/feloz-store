@@ -180,17 +180,6 @@
       "packageName": "com.ion.tv"
     },
     {
-      "id": "gvision-tv",
-      "name": "Gvision Lite V3",
-      "category": "TV & Siaran Langsung",
-      "desc": "Aplikasi TV & siaran langsung untuk Android Box.",
-      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/gvision-tv.png",
-      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/gvision-tv-3L.apk",
-      "version": "3L",
-      "size": "9 MB",
-      "packageName": "bayustecu.gvision.lite.v3"
-    },
-    {
       "id": "rbtv",
       "name": "RBTV+",
       "category": "TV & Siaran Langsung",
@@ -486,15 +475,14 @@
       "version": "1.0.0",
       "size": "15 MB",
       "packageName": "com.kotakawan.app"
-    }
-,
+    },
     {
       "id": "tivimate",
       "name": "TiviMate",
       "category": "TV & Siaran Langsung",
       "desc": "Aplikasi TV & siaran langsung untuk Android Box.",
-      "iconUrl": "https://raw.githubusercontent.com/Makdang/feloz-store/main/icons/tivimate.png?v=202612151601",
-      "apkUrl": "https://github.com/Makdang/feloz-store/releases/download/aplikasi/tivimate-5.2.0.apk",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/tivimate.png?v=202612151601",
+      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/tivimate-5.2.0.apk",
       "version": "5.2.0",
       "size": "16 MB",
       "packageName": "ar.tvplayer.tv"
@@ -504,8 +492,8 @@
       "name": "OTT Navigator",
       "category": "TV & Siaran Langsung",
       "desc": "Aplikasi TV & siaran langsung untuk Android Box.",
-      "iconUrl": "https://raw.githubusercontent.com/Makdang/feloz-store/main/icons/ott-navigator.png?v=202612151601",
-      "apkUrl": "https://github.com/Makdang/feloz-store/releases/download/aplikasi/ott-navigator-1.7.0.2.4.apk",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/ott-navigator.png?v=202612151601",
+      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/ott-navigator-1.7.0.2.4.apk",
       "version": "1.7.0.2.4",
       "size": "20 MB",
       "packageName": "studio.scillarium.ottnavigator"
@@ -515,8 +503,8 @@
       "name": "David TV",
       "category": "TV & Siaran Langsung",
       "desc": "Aplikasi TV & siaran langsung untuk Android Box.",
-      "iconUrl": "https://raw.githubusercontent.com/Makdang/feloz-store/main/icons/davidtv.png?v=202612151601",
-      "apkUrl": "https://github.com/Makdang/feloz-store/releases/download/aplikasi/davidtv-35.apk",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/davidtv.png?v=202612151601",
+      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/davidtv-35.apk",
       "version": "35",
       "size": "17 MB",
       "packageName": "com.idtv.go"
@@ -526,8 +514,8 @@
       "name": "WAKHAJI LITE",
       "category": "TV & Siaran Langsung",
       "desc": "Aplikasi TV & siaran langsung untuk Android Box.",
-      "iconUrl": "https://raw.githubusercontent.com/Makdang/feloz-store/main/icons/wakhaji.png?v=202612151601",
-      "apkUrl": "https://github.com/Makdang/feloz-store/releases/download/aplikasi/wakhaji-1.0.apk",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/wakhaji.png?v=202612151601",
+      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/wakhaji-1.0.apk",
       "version": "1.0",
       "size": "13 MB",
       "packageName": "lite.wakhaji.id"
@@ -537,23 +525,33 @@
       "name": "BOM Launcher",
       "category": "Launcher",
       "desc": "Launcher untuk Android Box.",
-      "iconUrl": "https://raw.githubusercontent.com/Makdang/feloz-store/main/icons/bom-launcher.png?v=202612151601",
-      "apkUrl": "https://github.com/Makdang/feloz-store/releases/download/aplikasi/bom-launcher-2281101-betaSTABIL.apk",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/bom-launcher.png?v=202612151601",
+      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/bom-launcher-2281101-betaSTABIL.apk",
       "version": "2281101-betaSTABIL",
       "size": "12 MB",
       "packageName": "com.bstudio.bomlauncher"
-    }
-  ,
+    },
     {
       "id": "feloz-tube-hp",
       "name": "Feloz Tube HP",
       "category": "Video",
       "desc": "YouTube untuk HP Android.",
-      "iconUrl": "https://raw.githubusercontent.com/Makdang/feloz-store/main/icons/feloz-tube.png",
-      "apkUrl": "https://github.com/Makdang/feloz-store/releases/download/aplikasi/Feloz_Tube_HP_v1.5_Semua_HP.apk",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/feloz-tube.png",
+      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/Feloz_Tube_HP_v1.5_Semua_HP.apk",
       "version": "1.5",
       "size": "28 MB",
       "packageName": "com.gg.tubehp"
+    },
+    {
+      "id": "bayustecu.gvision.lite.v3",
+      "name": "Gvision Lite V3",
+      "category": "Siaran TV",
+      "desc": "Indonesian",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/bayustecu.gvision.lite.v3.png?v=1797334906",
+      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/bayustecu.gvision.lite.v3-3l.apk",
+      "version": "3L",
+      "size": "9 MB",
+      "packageName": "bayustecu.gvision.lite.v3"
     }
   ]
 }
