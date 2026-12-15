@@ -464,6 +464,17 @@
       "version": "1.2.3.1113.03",
       "size": "40 MB",
       "packageName": "com.community.mbox.tv"
+    },
+    {
+      "id": "com.adixtream.app",
+      "name": "AdiXtream MOD V4.8.5",
+      "category": "Video",
+      "desc": "Indonesian",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/com.adixtream.app.png?v=1797323963",
+      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/com.adixtream.app-4.8.5.apk",
+      "version": "4.8.5",
+      "size": "78 MB",
+      "packageName": "com.adixtream.app"
     }
   ]
 }
