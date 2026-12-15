@@ -453,6 +453,17 @@
       "version": "1.2.18",
       "size": "48 MB",
       "packageName": "com.leonynet.iptv"
+    },
+    {
+      "id": "com.community.mbox.tv",
+      "name": "MovieBoxTV",
+      "category": "Video",
+      "desc": "Indonesian",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/com.community.mbox.tv.png?v=1797323738",
+      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/com.community.mbox.tv-1.2.3.1113.03.apk",
+      "version": "1.2.3.1113.03",
+      "size": "40 MB",
+      "packageName": "com.community.mbox.tv"
     }
   ]
 }
