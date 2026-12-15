@@ -378,17 +378,6 @@
       "packageName": "de.herber_edevelopment.m3uiptv"
     },
     {
-      "id": "com.lagradost.cloudstream3",
-      "name": "CloudStream Revolution",
-      "category": "Video",
-      "desc": "Indonesian",
-      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/com.lagradost.cloudstream3.png?v=1797321142",
-      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/com.lagradost.cloudstream3-4.8.0.apk",
-      "version": "4.8.0",
-      "size": "69 MB",
-      "packageName": "com.lagradost.cloudstream3"
-    },
-    {
       "id": "com.cineflow.app",
       "name": "Cineflow",
       "category": "Video",
@@ -563,6 +552,17 @@
       "version": "1.1",
       "size": "34 MB",
       "packageName": "movies07prime.com"
+    },
+    {
+      "id": "com.lagradost.cloudstream3",
+      "name": "CloudStream",
+      "category": "Video",
+      "desc": "Indonesian",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/com.lagradost.cloudstream3.png?v=1797335255",
+      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/com.lagradost.cloudstream3-4.9.1.apk",
+      "version": "4.9.1",
+      "size": "73 MB",
+      "packageName": "com.lagradost.cloudstream3"
     }
   ]
 }
