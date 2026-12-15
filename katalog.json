@@ -475,6 +475,17 @@
       "version": "4.8.5",
       "size": "78 MB",
       "packageName": "com.adixtream.app"
+    },
+    {
+      "id": "com.kotakawan.app",
+      "name": "KotakAwan",
+      "category": "Video",
+      "desc": "Indonesian",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/com.kotakawan.app.png?v=1797324099",
+      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/com.kotakawan.app-1.0.0.apk",
+      "version": "1.0.0",
+      "size": "15 MB",
+      "packageName": "com.kotakawan.app"
     }
   ]
 }
