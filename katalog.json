@@ -144,6 +144,17 @@
       "version": "1.2",
       "size": "18 MB",
       "packageName": "com.sumaleng.tv"
+    },
+    {
+      "id": "com.donz.television",
+      "name": "Donz Television",
+      "category": "Siaran TV",
+      "desc": "Indonesian",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/com.donz.television.png",
+      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/com.donz.television-5.0.0.apk",
+      "version": "5.0.0",
+      "size": "22 MB",
+      "packageName": "com.donz.television"
     }
   ]
 }
