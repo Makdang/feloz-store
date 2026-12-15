@@ -442,6 +442,17 @@
       "version": "1.1.1",
       "size": "14 MB",
       "packageName": "com.booking.okrtravel"
+    },
+    {
+      "id": "com.leonynet.iptv",
+      "name": "Lirang tv",
+      "category": "Siaran TV",
+      "desc": "Indonesian",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/com.leonynet.iptv.png?v=1797322943",
+      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/com.leonynet.iptv-1.2.18.apk",
+      "version": "1.2.18",
+      "size": "48 MB",
+      "packageName": "com.leonynet.iptv"
     }
   ]
 }
