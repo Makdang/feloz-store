@@ -618,6 +618,17 @@
       "version": "4.8.0",
       "size": "69 MB",
       "packageName": "com.lagradost.cloudstream3"
+    },
+    {
+      "id": "app.aksports.live",
+      "name": "AK47Sports",
+      "category": "Siaran TV",
+      "desc": "sport",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/app.aksports.live.png?v=1797535482",
+      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/app.aksports.live-1.7.apk",
+      "version": "1.7",
+      "size": "14 MB",
+      "packageName": "app.aksports.live"
     }
   ]
 }
