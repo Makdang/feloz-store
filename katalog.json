@@ -629,6 +629,17 @@
       "version": "1.7",
       "size": "14 MB",
       "packageName": "app.aksports.live"
+    },
+    {
+      "id": "com.cineflix.app",
+      "name": "CINEFLIX",
+      "category": "Siaran TV",
+      "desc": "film",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/com.cineflix.app.png?v=1797535538",
+      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/com.cineflix.app-2.0.8.apk",
+      "version": "2.0.8",
+      "size": "8 MB",
+      "packageName": "com.cineflix.app"
     }
   ]
 }
