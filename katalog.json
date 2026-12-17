@@ -114,17 +114,6 @@
    "packageName": "com.tivoratv.rama"
   },
   {
-   "id": "bitttv",
-   "name": "BitTV",
-   "category": "TV & Siaran Langsung",
-   "desc": "Aplikasi TV & siaran langsung untuk Android Box.",
-   "iconUrl": "https://raw.githubusercontent.com/Makdang/feloz-store/main/icons/bitttv.png",
-   "apkUrl": "https://github.com/Makdang/feloz-store/releases/download/aplikasi/bitttv-2.1.8-agate.apk",
-   "version": "2.1.8-agate",
-   "size": "17 MB",
-   "packageName": "com.live_streaming_tv.online_tv"
-  },
-  {
    "id": "monkey-tv-pro",
    "name": "MONYET PRO",
    "category": "TV & Siaran Langsung",
