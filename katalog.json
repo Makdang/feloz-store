@@ -22,7 +22,18 @@
       "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/Feloz_Karaoke_v3.0_Semua_Box.apk",
       "version": "3.0",
       "size": "31 MB",
-      "packageName": "com.feloz.karaoke"}, {"id":"feloz-musik","name":"Feloz Musik","category":"Musik","desc":"Musik untuk Android Box 6-14. Cari lagu apa pun langsung keluar banyak, klik langsung berputar, animasi DJ piringan berputar, Volume Stabil, tanpa iklan.","iconUrl":"https://raw.githubusercontent.com/Makdang/feloz-store/main/icons/feloz-musik.png","apkUrl":"https://github.com/Makdang/feloz-store/releases/download/aplikasi/Feloz_Musik_v3.1_Semua_Box.apk","version":"3.1","size":"28 MB","packageName":"com.feloz.musik"
+      "packageName": "com.feloz.karaoke"
+    },
+    {
+      "id": "feloz-musik",
+      "name": "Feloz Musik",
+      "category": "Musik",
+      "desc": "Musik untuk Android Box 6-14. Cari lagu apa pun langsung keluar banyak, klik langsung berputar, animasi DJ piringan berputar, Volume Stabil, tanpa iklan.",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/feloz-musik.png",
+      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/Feloz_Musik_v3.1_Semua_Box.apk",
+      "version": "3.1",
+      "size": "28 MB",
+      "packageName": "com.feloz.musik"
     },
     {
       "id": "smarttube-stable",
@@ -618,6 +629,17 @@
       "version": "1.0.18",
       "size": "44 MB",
       "packageName": "com.dtv.player"
+    },
+    {
+      "id": "com.dopaminetv",
+      "name": "Dopamine TV",
+      "category": "Siaran TV",
+      "desc": "Indonesian",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/com.dopaminetv.png?v=1797617250",
+      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/com.dopaminetv-1.0.9.apk",
+      "version": "1.0.9",
+      "size": "9 MB",
+      "packageName": "com.dopaminetv"
     }
   ]
 }
