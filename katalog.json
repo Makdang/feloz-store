@@ -22,7 +22,7 @@
       "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/Feloz_Karaoke_v3.0_Semua_Box.apk",
       "version": "3.0",
       "size": "31 MB",
-      "packageName": "com.feloz.karaoke"
+      "packageName": "com.feloz.karaoke"}, {"id":"feloz-musik","name":"Feloz Musik","category":"Musik","desc":"Musik untuk Android Box 6-14. Cari lagu apa pun langsung keluar banyak, klik langsung berputar, animasi DJ piringan berputar, Volume Stabil, tanpa iklan.","iconUrl":"https://raw.githubusercontent.com/Makdang/feloz-store/main/icons/feloz-musik.png","apkUrl":"https://github.com/Makdang/feloz-store/releases/download/aplikasi/Feloz_Musik_v3.1_Semua_Box.apk","version":"3.1","size":"28 MB","packageName":"com.feloz.musik"
     },
     {
       "id": "smarttube-stable",
