@@ -92,17 +92,6 @@
       "packageName": "com.pro.cricztv"
     },
     {
-      "id": "dopamine",
-      "name": "Dopamine TV",
-      "category": "TV & Siaran Langsung",
-      "desc": "Aplikasi TV & siaran langsung untuk Android Box.",
-      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/dopamine.png",
-      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/dopamine-1.0.9.apk",
-      "version": "1.0.9",
-      "size": "17 MB",
-      "packageName": "com.dopaminetv"
-    },
-    {
       "id": "tivora-tv",
       "name": "Tivora V1.3",
       "category": "TV & Siaran Langsung",
@@ -244,17 +233,6 @@
       "version": "1.2.7-Premium",
       "size": "10 MB",
       "packageName": "com.anchor.asique"
-    },
-    {
-      "id": "garuda-tv",
-      "name": "Garuda TV",
-      "category": "TV & Siaran Langsung",
-      "desc": "Aplikasi TV & siaran langsung untuk Android Box.",
-      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/tv-garuda.png",
-      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/tv-garuda-2.4.apk",
-      "version": "2.4",
-      "size": "17 MB",
-      "packageName": "net.andratv.tv"
     },
     {
       "id": "rajawebtv",
