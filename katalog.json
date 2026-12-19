@@ -640,6 +640,17 @@
       "version": "1.0.9",
       "size": "9 MB",
       "packageName": "com.dopaminetv"
+    },
+    {
+      "id": "com.sriwijaya.tv",
+      "name": "Sriwijaya TV",
+      "category": "Siaran TV",
+      "desc": "Indonesian",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/com.sriwijaya.tv.png?v=1797658483",
+      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/com.sriwijaya.tv-4.0.apk",
+      "version": "4.0",
+      "size": "12 MB",
+      "packageName": "com.sriwijaya.tv"
     }
   ]
 }
