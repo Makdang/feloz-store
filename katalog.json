@@ -651,6 +651,21 @@
       "version": "4.0",
       "size": "12 MB",
       "packageName": "com.sriwijaya.tv"
+    },
+    {
+      "id": "id.ruangtonton.app.tv",
+      "name": "Nobargasi TV",
+      "category": "Video",
+      "desc": "Indonesian",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/id.ruangtonton.app.tv.png?v=1797762603",
+      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/id.ruangtonton.app.tv-1.27-tv.apk",
+      "version": "1.27-tv",
+      "sourceType": "",
+      "sfileUrl": "",
+      "sfileStatus": "",
+      "iconOriginal": true,
+      "size": "2 MB",
+      "packageName": "id.ruangtonton.app.tv"
     }
   ]
 }
