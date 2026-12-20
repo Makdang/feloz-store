@@ -666,6 +666,22 @@
       "iconOriginal": true,
       "size": "2 MB",
       "packageName": "id.ruangtonton.app.tv"
+    },
+    {
+      "id": "com.tailscale.ipn",
+      "name": "Tailscale",
+      "category": "Utilitas",
+      "desc": "VPN mesh resmi Tailscale berbasis WireGuard untuk menghubungkan Android Box ke jaringan pribadi (tailnet) secara aman.",
+      "iconUrl": "https://raw.githubusercontent.com/tailscale/tailscale-android/main/metadata/en-US/images/icon.png",
+      "apkUrl": "https://github.com/tailscale/tailscale-android/releases/download/1.106.7-t6e0a772fa-gcadacfb78/tailscale-android-universal-1.106.7.apk",
+      "version": "1.106.7",
+      "sourceType": "",
+      "sfileUrl": "",
+      "sfileStatus": "",
+      "iconOriginal": true,
+      "size": "103 MB",
+      "packageName": "com.tailscale.ipn"
     }
   ]
 }
+
