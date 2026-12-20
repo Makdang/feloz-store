@@ -681,7 +681,21 @@
       "iconOriginal": true,
       "size": "103 MB",
       "packageName": "com.tailscale.ipn"
+    },
+    {
+      "id": "com.yablio.sendfilestotv",
+      "name": "Send Files to TV",
+      "category": "Utilitas",
+      "desc": "Kirim file dan APK dari HP ke Android TV atau Smart TV dengan cepat lewat Wi-Fi lokal tanpa kabel, resmi dari Yablio.",
+      "iconUrl": "https://www.sendfilestotv.app/web/image/website/1/logo/Send%20Files%20To%20TV?unique=9f4893f",
+      "apkUrl": "https://www.apkmirror.com/apk/yablio/send-files-to-tv/send-files-to-tv-1-3-8-release/send-files-to-tv-1-3-8-android-apk-download/download/?key=a3bfd76e1371bbc9923d4d4e2916c33859232491&forcebaseapk=true",
+      "version": "1.3.8",
+      "sourceType": "",
+      "sfileUrl": "",
+      "sfileStatus": "",
+      "iconOriginal": true,
+      "size": "9.2 MB",
+      "packageName": "com.yablio.sendfilestotv"
     }
   ]
 }
-
