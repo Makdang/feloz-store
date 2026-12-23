@@ -576,17 +576,6 @@
       "packageName": "id.launcher.tvbox"
     },
     {
-      "id": "aura-tv-home",
-      "name": "Aura TV Home",
-      "category": "Launcher",
-      "desc": "Launcher Android TV dengan widget jadwal sholat, jadwal sepak bola, dock aplikasi, live wallpaper dan update OTA. Android 8+.",
-      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/aura-tv-home.png",
-      "apkUrl": "https:\/\/github.com\/luthpunk\/aura-tv-home\/releases\/download\/build-169\/aura-tv-home.apk",
-      "version": "3.9.0-id",
-      "size": "1 MB",
-      "packageName": "com.gathin.tvhome"
-    },
-    {
       "id": "com.lagradost.cloudstream3",
       "name": "CloudStream Revolution",
       "category": "Video",
