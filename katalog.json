@@ -465,6 +465,21 @@
       "iconOriginal": true,
       "size": "9 MB",
       "packageName": "com.dopaminetv"
+    },
+    {
+      "id": "com.rrdroid.netflixtv",
+      "name": "Feloz Netflix",
+      "category": "Siaran TV",
+      "desc": "os 9",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/com.rrdroid.netflixtv.png?v=1798035676",
+      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/com.rrdroid.netflixtv-1.2.apk",
+      "version": "1.2",
+      "sourceType": "",
+      "sfileUrl": "",
+      "sfileStatus": "",
+      "iconOriginal": true,
+      "size": "1 MB",
+      "packageName": "com.rrdroid.netflixtv"
     }
   ]
 }
