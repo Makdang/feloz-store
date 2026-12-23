@@ -480,6 +480,21 @@
       "iconOriginal": true,
       "size": "1 MB",
       "packageName": "com.rrdroid.netflixtv"
+    },
+    {
+      "id": "com.kltra.tv",
+      "name": "Kltratv",
+      "category": "Siaran TV",
+      "desc": "Indonesian",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/com.kltra.tv.png?v=1798035776",
+      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/com.kltra.tv-3.2.2---ace.apk",
+      "version": "3.2.2 - Ace",
+      "sourceType": "",
+      "sfileUrl": "",
+      "sfileStatus": "",
+      "iconOriginal": true,
+      "size": "14 MB",
+      "packageName": "com.kltra.tv"
     }
   ]
 }
