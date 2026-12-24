@@ -17,10 +17,10 @@
       "id": "feloz-karaoke",
       "name": "Feloz Karaoke",
       "category": "Karaoke",
-      "desc": "Karaoke di rumah serasa di tempat karaoke. Coba gratis 1 jam, aktivasi Rp10.000\/bulan.",
+      "desc": "Karaoke di rumah serasa di tempat karaoke. Tanpa aktivasi, langsung pakai.",
       "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/feloz-karaoke.png",
-      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/Feloz_Karaoke_v3.0_Semua_Box.apk",
-      "version": "3.0",
+      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/Feloz_Karaoke_v3.12_Semua_Box.apk",
+      "version": "3.12",
       "size": "31 MB",
       "packageName": "com.feloz.karaoke"
     },
