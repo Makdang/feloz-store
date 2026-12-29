@@ -158,39 +158,6 @@
       "packageName": "com.fornax.vortex"
     },
     {
-      "id": "com.bonetv.iptv",
-      "name": "BONE TV",
-      "category": "Siaran TV",
-      "desc": "Indonesian",
-      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/com.bonetv.iptv.png?v=1797322520",
-      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/com.bonetv.iptv-3.2.apk",
-      "version": "3.2",
-      "size": "11 MB",
-      "packageName": "com.bonetv.iptv"
-    },
-    {
-      "id": "com.booking.okrtravel",
-      "name": "CinePlus",
-      "category": "Video",
-      "desc": "Indonesian",
-      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/com.booking.okrtravel.png?v=1797322752",
-      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/com.booking.okrtravel-1.1.1.apk",
-      "version": "1.1.1",
-      "size": "14 MB",
-      "packageName": "com.booking.okrtravel"
-    },
-    {
-      "id": "com.leonynet.iptv",
-      "name": "Lirang tv",
-      "category": "Siaran TV",
-      "desc": "Indonesian",
-      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/com.leonynet.iptv.png?v=202612151552",
-      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/com.leonynet.iptv-1.2.18.apk",
-      "version": "1.2.18",
-      "size": "48 MB",
-      "packageName": "com.leonynet.iptv"
-    },
-    {
       "id": "com.community.mbox.tv",
       "name": "MovieBoxTV",
       "category": "Video",
@@ -279,17 +246,6 @@
       "packageName": "bayustecu.gvision.lite.v3"
     },
     {
-      "id": "movies07prime.com",
-      "name": "Movies07Prime",
-      "category": "Video",
-      "desc": "Indonesian",
-      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/movies07prime.com.png?v=1797335120",
-      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/movies07prime.com-1.1.apk",
-      "version": "1.1",
-      "size": "34 MB",
-      "packageName": "movies07prime.com"
-    },
-    {
       "id": "baim-launcher",
       "name": "BAIM Launcher",
       "category": "Launcher",
@@ -321,28 +277,6 @@
       "version": "4.8.0",
       "size": "69 MB",
       "packageName": "com.lagradost.cloudstream3"
-    },
-    {
-      "id": "app.aksports.live",
-      "name": "AK47Sports",
-      "category": "Siaran TV",
-      "desc": "sport",
-      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/app.aksports.live.png?v=1797535482",
-      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/app.aksports.live-1.7.apk",
-      "version": "1.7",
-      "size": "14 MB",
-      "packageName": "app.aksports.live"
-    },
-    {
-      "id": "com.cineflix.app",
-      "name": "CINEFLIX",
-      "category": "Siaran TV",
-      "desc": "film",
-      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/com.cineflix.app.png?v=1797535538",
-      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/com.cineflix.app-2.0.8.apk",
-      "version": "2.0.8",
-      "size": "8 MB",
-      "packageName": "com.cineflix.app"
     },
     {
       "id": "id.ruangtonton.app.tv",
@@ -388,21 +322,6 @@
       "iconOriginal": true,
       "size": "1 MB",
       "packageName": "com.rrdroid.netflixtv"
-    },
-    {
-      "id": "com.kltra.tv",
-      "name": "Kltratv",
-      "category": "Siaran TV",
-      "desc": "Indonesian",
-      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/com.kltra.tv.png?v=1798035776",
-      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/com.kltra.tv-3.2.2---ace.apk",
-      "version": "3.2.2 - Ace",
-      "sourceType": "",
-      "sfileUrl": "",
-      "sfileStatus": "",
-      "iconOriginal": true,
-      "size": "14 MB",
-      "packageName": "com.kltra.tv"
     },
     {
       "id": "com.aistudio.geulistv.revxyz",
