@@ -103,17 +103,6 @@
       "packageName": "com.ak.tv"
     },
     {
-      "id": "ion-tv",
-      "name": "ion tv",
-      "category": "TV & Siaran Langsung",
-      "desc": "Aplikasi TV & siaran langsung untuk Android Box.",
-      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/ion-tv.png",
-      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/ion-tv-1.1.11.apk",
-      "version": "1.1.11",
-      "size": "9 MB",
-      "packageName": "com.ion.tv"
-    },
-    {
       "id": "rbtv",
       "name": "RBTV+",
       "category": "TV & Siaran Langsung",
@@ -420,7 +409,7 @@
       "name": "Geulis TV",
       "category": "Siaran TV",
       "desc": "Indonesian",
-      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/com.aistudio.geulistv.revxyz.png?v=1798556029",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/com.aistudio.geulistv.revxyz.png?v=1798556030",
       "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/com.aistudio.geulistv.revxyz-6.0.0.apk",
       "version": "6.0.0",
       "sourceType": "",
