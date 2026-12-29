@@ -414,6 +414,21 @@
       "iconOriginal": true,
       "size": "14 MB",
       "packageName": "com.kltra.tv"
+    },
+    {
+      "id": "com.aistudio.geulistv.revxyz",
+      "name": "Geulis TV",
+      "category": "Siaran TV",
+      "desc": "Indonesian",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/com.aistudio.geulistv.revxyz.png?v=1798556029",
+      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/com.aistudio.geulistv.revxyz-6.0.0.apk",
+      "version": "6.0.0",
+      "sourceType": "",
+      "sfileUrl": "",
+      "sfileStatus": "",
+      "iconOriginal": true,
+      "size": "6 MB",
+      "packageName": "com.aistudio.geulistv.revxyz"
     }
   ]
 }
