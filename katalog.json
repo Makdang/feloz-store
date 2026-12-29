@@ -180,17 +180,6 @@
       "packageName": "com.zettv"
     },
     {
-      "id": "geulis-tv",
-      "name": "Geulis TV",
-      "category": "TV & Siaran Langsung",
-      "desc": "Aplikasi TV & siaran langsung untuk Android Box.",
-      "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/geulis-tv-premium.png",
-      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/geulis-tv-premium-1.0.apk",
-      "version": "1.0",
-      "size": "11 MB",
-      "packageName": "com.aistudio.geulistv.qypxmr"
-    },
-    {
       "id": "de.herber_edevelopment.m3uiptv",
       "name": "M3U IPTV",
       "category": "TV & Siaran Langsung",
