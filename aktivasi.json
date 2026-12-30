@@ -1,3 +1,11 @@
 {
-  "aktivasi": []
+  "aktivasi": [
+    {
+      "kode": "USERR",
+      "paket": "1 Bulan",
+      "harga": "Rp 20.000",
+      "berakhir": 1801238012090,
+      "diperbarui": 1798646012090
+    }
+  ]
 }
