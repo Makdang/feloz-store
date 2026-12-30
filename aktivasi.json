@@ -6,6 +6,13 @@
       "harga": "Rp 20.000",
       "berakhir": 1801238012090,
       "diperbarui": 1798646012090
+    },
+    {
+      "kode": "VERRY",
+      "paket": "1 Tahun",
+      "harga": "Rp 135.000",
+      "berakhir": 1830182255250,
+      "diperbarui": 1798646255250
     }
   ]
 }
