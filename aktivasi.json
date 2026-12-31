@@ -13,6 +13,14 @@
       "harga": "Rp 20.000",
       "berakhir": 1801238638571,
       "diperbarui": 1798646638571
+    },
+    {
+      "kode": "USERR",
+      "paket": "1 Jam",
+      "harga": "Rp 5.000",
+      "mulai": 1798698996652,
+      "berakhir": 1798702596652,
+      "diperbarui": 1798698996652
     }
   ]
 }
