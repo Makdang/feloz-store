@@ -11,7 +11,7 @@
       "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/Feloz_Tube_v7.24_Semua_Box.apk",
       "version": "7.24",
       "size": "78 MB",
-      "packageName": "com.gg.tubetv"
+      "packageName": "com.gg.tubetv", "versionCode": 115
     },
     {
       "id": "feloz-musik",
@@ -22,7 +22,7 @@
       "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/Feloz_Musik_v3.1_Semua_Box.apk",
       "version": "3.1",
       "size": "28 MB",
-      "packageName": "com.feloz.musik"
+      "packageName": "com.feloz.musik", "versionCode": 22
     },
     {
       "id": "smarttube-stable",
@@ -221,7 +221,7 @@
       "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/Feloz_Tube_HP_v3.2_Semua_HP.apk",
       "version": "3.2",
       "size": "1 MB",
-      "packageName": "com.gg.tubehp"
+      "packageName": "com.gg.tubehp", "versionCode": 17
     },
     {
       "id": "bayustecu.gvision.lite.v3",
