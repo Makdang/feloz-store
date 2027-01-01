@@ -8,11 +8,11 @@
       "category": "Video",
       "desc": "YouTube tanpa iklan 2 mode: YouTube biasa bebas + Mode Karaoke (hanya video karaoke, antrian lagu, riwayat terpisah). Ganti wallpaper background, logo Feloz Tube, remote satu pencet satu kotak. Mengikuti aktivasi Feloz Store.",
       "iconUrl": "https:\/\/raw.githubusercontent.com\/Makdang\/feloz-store\/main\/icons\/feloz-tube-v722.png",
-      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/Feloz_Tube_v7.29_Semua_Box.apk",
-      "version": "7.29",
+      "apkUrl": "https:\/\/github.com\/Makdang\/feloz-store\/releases\/download\/aplikasi\/Feloz_Tube_v7.42_Semua_Box.apk",
+      "version": "7.42",
       "size": "78 MB",
       "packageName": "com.gg.tubetv",
-      "versionCode": 120
+      "versionCode": 133
     },
     {
       "id": "feloz-musik",
